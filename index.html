@@ -3,40 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0a0e27" />
-  <title>Anandha Ramesh S — Python Backend & AI Engineer</title>
+  <meta name="theme-color" content="#ffffff" />
+  <title>Anandha Ramesh S — Python Backend &amp; AI Engineer</title>
   <meta name="description" content="Python Backend Developer specializing in FastAPI, Django, AI/GenAI (RAG, LangChain), and large-scale Web Scraping. Based in Bengaluru, India." />
   <meta name="keywords" content="Python Developer, Backend Developer, FastAPI, Django, AI Engineer, RAG, LangChain, Web Scraping, Scrapy, Bengaluru" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Anandha Ramesh S — Python Backend & AI Engineer" />
+  <meta property="og:title" content="Anandha Ramesh S — Python Backend &amp; AI Engineer" />
   <meta property="og:description" content="Python Backend Developer | FastAPI · Django · GenAI/RAG · Web Scraping" />
   <meta property="og:type" content="website" />
 
-  <!-- Favicon (inline SVG, no extra request) -->
-  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236366f1'/><text x='50%25' y='55%25' font-family='Inter,sans-serif' font-size='34' font-weight='800' fill='white' text-anchor='middle' dominant-baseline='middle'>A</text></svg>" />
+  <!-- Favicon: minimal monogram -->
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230f172a'/><text x='50%25' y='56%25' font-family='Georgia,serif' font-size='34' font-weight='600' fill='white' text-anchor='middle' dominant-baseline='middle'>A</text></svg>" />
 
-  <!-- Fonts -->
+  <!-- Fonts: Inter for UI, Fraunces for the hero name -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Background gradient orbs -->
-  <div class="bg-orbs" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
+  <!-- Top progress strip -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#home" class="nav-logo">
-        <span class="logo-mark">AR</span>
-        <span class="logo-text">Anandha</span>
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Anandha Ramesh</span>
       </a>
 
       <nav class="nav-links" id="navLinks">
@@ -58,26 +54,28 @@
     <!-- HERO -->
     <section id="home" class="hero">
       <div class="container hero-inner">
-        <p class="eyebrow"><span class="dot"></span> Available for new opportunities</p>
-        <h1 class="hero-title">
-          Hi, I'm <span class="gradient-text">Anandha Ramesh</span>.<br />
-          I build <span class="rotator">
-            <span>scalable APIs.</span>
-            <span>AI-powered systems.</span>
-            <span>web crawlers.</span>
-            <span>data pipelines.</span>
-          </span>
-        </h1>
-        <p class="hero-sub">
-          Python Backend Developer with 1.10+ years of experience shipping
-          production systems in <strong>FastAPI</strong>, <strong>Django</strong>,
-          <strong>RAG / LangChain</strong> and large-scale <strong>web scraping</strong>.
-          Based in Bengaluru, India.
+        <p class="eyebrow">
+          <span class="dot"></span>
+          Available for new opportunities
         </p>
+
+        <h1 class="hero-title">
+          Anandha Ramesh<span class="hero-period">.</span>
+        </h1>
+        <p class="hero-role">Python Backend Developer · AI / GenAI Engineer</p>
+
+        <p class="hero-sub">
+          I build scalable REST APIs, AI-integrated systems, and large-scale
+          web scraping pipelines using <strong>FastAPI</strong>,
+          <strong>Django</strong>, <strong>RAG / LangChain</strong> and
+          modern data tooling. Currently shipping production systems for
+          government and enterprise clients in Bengaluru, India.
+        </p>
+
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View Projects</a>
           <a href="assets/resume.pdf" class="btn btn-secondary" download>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Resume
           </a>
         </div>
@@ -92,11 +90,11 @@
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="section">
+    <section id="about" class="section section-soft">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">01</span>
-          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <span class="section-num">01 — About</span>
+          <h2 class="section-title">A backend engineer who cares about data, AI, and shipping clean systems.</h2>
         </div>
         <div class="about-grid">
           <div class="about-text">
@@ -110,29 +108,33 @@
               My sweet spot is the intersection of <strong>backend engineering</strong>,
               <strong>GenAI</strong> (RAG, LangChain, Gemini, Groq), and
               <strong>web scraping at scale</strong> — turning messy data from
-              50+ heterogeneous websites and PDFs into clean, queryable APIs.
+              heterogeneous websites and PDFs into clean, queryable APIs.
             </p>
             <p>
-              I care about clean code, measurable outcomes, and building
-              software that earns its place in production.
+              I care about clean code, measurable outcomes, and software that
+              earns its place in production.
             </p>
 
             <div class="about-meta">
-              <div><span>📍</span> Bengaluru, India</div>
-              <div><span>💼</span> Open to Remote / Hybrid / On-site</div>
-              <div><span>⏱️</span> 15-day notice period</div>
+              <div><span class="meta-key">Location</span><span>Bengaluru, India</span></div>
+              <div><span class="meta-key">Work mode</span><span>Remote · Hybrid · On-site</span></div>
+              <div><span class="meta-key">Notice</span><span>15 days</span></div>
+              <div><span class="meta-key">Languages</span><span>English, Tamil</span></div>
             </div>
           </div>
 
           <aside class="about-card">
             <h3>Quick facts</h3>
-            <ul>
-              <li><strong>Currently:</strong> Python Backend Developer @ Allotropy Systems</li>
-              <li><strong>Stack:</strong> FastAPI · Django · PostgreSQL · AWS · LangChain</li>
-              <li><strong>Crawlers:</strong> Scrapy · Playwright · Selenium · BS4</li>
-              <li><strong>Education:</strong> M.Sc. Statistics</li>
-              <li><strong>Languages:</strong> English, Tamil</li>
-            </ul>
+            <dl>
+              <dt>Currently</dt>
+              <dd>Python Backend Developer, Allotropy Systems</dd>
+              <dt>Stack</dt>
+              <dd>FastAPI · Django · PostgreSQL · AWS · LangChain</dd>
+              <dt>Crawlers</dt>
+              <dd>Scrapy · Playwright · Selenium · BeautifulSoup</dd>
+              <dt>Education</dt>
+              <dd>M.Sc. in Statistics</dd>
+            </dl>
           </aside>
         </div>
       </div>
@@ -142,13 +144,12 @@
     <section id="skills" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">02</span>
-          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <span class="section-num">02 — Skills</span>
+          <h2 class="section-title">A pragmatic stack for backend, AI and data work.</h2>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
-            <div class="skill-icon">🐍</div>
             <h3>Languages</h3>
             <div class="chips">
               <span>Python</span><span>SQL</span><span>Bash</span>
@@ -156,8 +157,7 @@
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">⚡</div>
-            <h3>Backend & APIs</h3>
+            <h3>Backend &amp; APIs</h3>
             <div class="chips">
               <span>FastAPI</span><span>Django</span><span>DRF</span>
               <span>Flask</span><span>REST</span><span>Microservices</span>
@@ -165,19 +165,17 @@
             </div>
           </div>
 
-          <div class="skill-card highlight">
-            <div class="skill-icon">🕷️</div>
-            <h3>Web Scraping & Crawling</h3>
+          <div class="skill-card">
+            <h3>Web Scraping &amp; Crawling</h3>
             <div class="chips">
               <span>Scrapy</span><span>BeautifulSoup4</span><span>Selenium</span>
               <span>Playwright</span><span>Requests</span><span>aiohttp</span>
               <span>lxml</span><span>Proxy rotation</span>
-              <span>Anti-bot bypass</span><span>CAPTCHA</span>
+              <span>Anti-bot bypass</span><span>CAPTCHA handling</span>
             </div>
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">🤖</div>
             <h3>AI / GenAI / NLP</h3>
             <div class="chips">
               <span>RAG</span><span>LangChain</span><span>LlamaIndex</span>
@@ -188,7 +186,6 @@
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">📊</div>
             <h3>Data Engineering</h3>
             <div class="chips">
               <span>Pandas</span><span>NumPy</span><span>ETL</span>
@@ -198,7 +195,6 @@
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">🗄️</div>
             <h3>Databases</h3>
             <div class="chips">
               <span>PostgreSQL</span><span>MySQL</span><span>SQLite</span>
@@ -207,16 +203,14 @@
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">☁️</div>
-            <h3>Cloud & DevOps</h3>
+            <h3>Cloud &amp; DevOps</h3>
             <div class="chips">
               <span>AWS S3</span><span>EC2</span><span>Docker</span>
-              <span>Git / GitHub</span><span>Linux</span><span>CI/CD</span>
+              <span>Git</span><span>GitHub</span><span>Linux</span><span>CI/CD</span>
             </div>
           </div>
 
           <div class="skill-card">
-            <div class="skill-icon">🔐</div>
             <h3>Security</h3>
             <div class="chips">
               <span>JWT</span><span>OAuth2</span><span>Bcrypt</span>
@@ -228,25 +222,26 @@
     </section>
 
     <!-- EXPERIENCE -->
-    <section id="experience" class="section">
+    <section id="experience" class="section section-soft">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">03</span>
-          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+          <span class="section-num">03 — Experience</span>
+          <h2 class="section-title">Building production systems for real clients.</h2>
         </div>
 
         <ol class="timeline">
           <li class="timeline-item">
-            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-head">
-                <h3>Python Backend Developer</h3>
+                <div>
+                  <h3>Python Backend Developer</h3>
+                  <p class="timeline-company">Allotropy Systems · Bengaluru, India</p>
+                </div>
                 <span class="timeline-date">Mar 2024 — Present</span>
               </div>
-              <p class="timeline-company">Allotropy Systems · Bengaluru, India</p>
               <ul class="timeline-bullets">
                 <li>Designed and shipped <strong>8+ production REST APIs</strong> on FastAPI / Django, handling 10K+ daily requests with sub-300ms latency.</li>
-                <li>Built end-to-end <strong>AI/GenAI pipelines</strong> (RAG + LangChain + Gemini/Groq) cutting manual document review by <strong>60%</strong>.</li>
+                <li>Built end-to-end <strong>AI / GenAI pipelines</strong> (RAG + LangChain + Gemini / Groq) cutting manual document review by <strong>60%</strong>.</li>
                 <li>Engineered <strong>web scraping services</strong> using Scrapy, BeautifulSoup, and Playwright ingesting data from 50+ sources daily.</li>
                 <li>Implemented secure auth (JWT, OAuth2, Bcrypt) and integrated AWS S3 for scalable storage of 100K+ client documents.</li>
                 <li>Optimised PostgreSQL queries, reducing report generation from 12s to <strong>under 3s</strong>.</li>
@@ -262,8 +257,8 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">04</span>
-          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <span class="section-num">04 — Selected Projects</span>
+          <h2 class="section-title">A few systems I'm proud to have shipped.</h2>
         </div>
 
         <div class="projects-grid">
@@ -278,10 +273,10 @@
               resilience, deduplication, and full observability.
             </p>
             <ul class="project-points">
-              <li>Scrapy spiders + Playwright/Selenium for JS-heavy and login-protected sites</li>
+              <li>Scrapy spiders + Playwright / Selenium for JS-heavy and login-protected sites</li>
               <li>Rotating proxies + UA randomization → block rate &lt; 2%</li>
               <li>Pandas dedup pipeline → 99.5% data integrity</li>
-              <li>FastAPI endpoints + cron scheduling + email alerts</li>
+              <li>FastAPI endpoints + cron scheduling + email alerts on failure</li>
             </ul>
             <div class="project-tech">
               <span>Python</span><span>Scrapy</span><span>Playwright</span>
@@ -317,7 +312,7 @@
               recommendations for enterprise audits.
             </p>
             <ul class="project-points">
-              <li>Vector-embedding comparison engine, <strong>90%+ recall</strong></li>
+              <li>Vector-embedding comparison engine — <strong>90%+ recall</strong></li>
               <li>Reduced manual audit time by over 50%</li>
             </ul>
             <div class="project-tech">
@@ -336,7 +331,7 @@
             </p>
             <ul class="project-points">
               <li>100+ hardware devices, zero-downtime deployments</li>
-              <li>WebRTC (Galene) video for remote training</li>
+              <li>WebRTC (Galene) video for remote training across districts</li>
             </ul>
             <div class="project-tech">
               <span>Django</span><span>DRF</span><span>WebRTC</span><span>Linux</span>
@@ -359,11 +354,11 @@
     </section>
 
     <!-- EDUCATION -->
-    <section id="education" class="section">
+    <section id="education" class="section section-soft">
       <div class="container">
         <div class="section-head">
-          <span class="section-num">05</span>
-          <h2 class="section-title">Education &amp; <span class="gradient-text">Certifications</span></h2>
+          <span class="section-num">05 — Education</span>
+          <h2 class="section-title">Foundations in statistics &amp; data science.</h2>
         </div>
 
         <div class="edu-grid">
@@ -390,8 +385,8 @@
     <section id="contact" class="section contact-section">
       <div class="container">
         <div class="section-head center">
-          <span class="section-num">06</span>
-          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <span class="section-num">06 — Contact</span>
+          <h2 class="section-title">Let's work together.</h2>
           <p class="section-sub">
             Open to Python backend, data engineering, and AI engineering roles —
             full-time, contract, or freelance.
@@ -400,32 +395,20 @@
 
         <div class="contact-cards">
           <a href="mailto:anandharamesh22@gmail.com" class="contact-card">
-            <div class="contact-icon">✉️</div>
-            <div>
-              <div class="contact-label">Email</div>
-              <div class="contact-value">anandharamesh22@gmail.com</div>
-            </div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">anandharamesh22@gmail.com</div>
           </a>
           <a href="tel:+916383350689" class="contact-card">
-            <div class="contact-icon">📱</div>
-            <div>
-              <div class="contact-label">Phone</div>
-              <div class="contact-value">+91 6383350689</div>
-            </div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 6383350689</div>
           </a>
-          <a href="https://www.linkedin.com/in/anandharamesh" target="_blank" rel="noopener" class="contact-card">
-            <div class="contact-icon">💼</div>
-            <div>
-              <div class="contact-label">LinkedIn</div>
-              <div class="contact-value">/in/anandharamesh</div>
-            </div>
+          <a href="https://www.linkedin.com/in/anandharamesh22" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">/in/anandharamesh22</div>
           </a>
-          <a href="https://github.com/anandharamesh" target="_blank" rel="noopener" class="contact-card">
-            <div class="contact-icon">💻</div>
-            <div>
-              <div class="contact-label">GitHub</div>
-              <div class="contact-value">@anandharamesh</div>
-            </div>
+          <a href="https://github.com/Anandharamesh" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">@Anandharamesh</div>
           </a>
         </div>
 
@@ -439,8 +422,13 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> Anandha Ramesh S — Built with HTML, CSS &amp; a lot of ☕</p>
-      <a href="#home" class="back-top">Back to top ↑</a>
+      <p>© <span id="year"></span> Anandha Ramesh S. Built with HTML, CSS &amp; care.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/anandharamesh22" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Anandharamesh" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:anandharamesh22@gmail.com">Email</a>
+        <a href="#home" class="back-top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
 

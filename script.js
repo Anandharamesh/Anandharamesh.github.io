@@ -1,4 +1,4 @@
-/* Portfolio interactions: nav scroll state, mobile menu, reveal animations */
+/* Portfolio interactions: nav scroll state, scroll progress, mobile menu, reveal animations */
 
 (() => {
   'use strict';
@@ -7,14 +7,24 @@
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  // Sticky-nav scroll style
+  // Sticky-nav scroll style + scroll progress strip
   const nav = document.getElementById('nav');
+  const progress = document.getElementById('scrollProgress');
+
   const onScroll = () => {
-    if (!nav) return;
-    if (window.scrollY > 12) nav.classList.add('scrolled');
-    else nav.classList.remove('scrolled');
+    const y = window.scrollY;
+    if (nav) {
+      if (y > 8) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    }
+    if (progress) {
+      const max = (document.documentElement.scrollHeight - window.innerHeight) || 1;
+      const pct = Math.min(100, Math.max(0, (y / max) * 100));
+      progress.style.width = pct + '%';
+    }
   };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 
   // Mobile menu toggle
@@ -32,7 +42,7 @@
 
   // Reveal-on-scroll
   const candidates = document.querySelectorAll(
-    '.section, .skill-card, .project-card, .edu-card, .contact-card, .timeline-item, .stat'
+    '.section-head, .skill-card, .project-card, .edu-card, .contact-card, .timeline-card, .stat, .about-card, .about-text'
   );
   candidates.forEach((el) => el.classList.add('reveal'));
 
